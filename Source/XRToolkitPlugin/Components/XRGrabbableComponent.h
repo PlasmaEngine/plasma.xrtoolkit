@@ -6,7 +6,7 @@
 
 class plXRHandComponent;
 
-using plXRGrabbableComponentManager = plComponentManager<class plXRGrabbableComponent, plBlockStorageType::FreeList>;
+using plXRGrabbableComponentManager = plComponentManager<class plXRGrabbableComponent>;
 
 /// \brief Marks an object that a plXRHandComponent can pick up, hold and throw.
 ///

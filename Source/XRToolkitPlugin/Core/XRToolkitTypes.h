@@ -116,9 +116,9 @@ namespace plXRToolkit
 
 /// \brief Calls Update() on each active component in the PreAsync phase while the world simulates, at ComponentType::UpdatePriority.
 template <typename ComponentType>
-class plXRToolkitComponentManager final : public plComponentManager<ComponentType, plBlockStorageType::FreeList>
+class plXRToolkitComponentManager final : public plComponentManager<ComponentType>
 {
-  using SUPER = plComponentManager<ComponentType, plBlockStorageType::FreeList>;
+  using SUPER = plComponentManager<ComponentType>;
 
 public:
   plXRToolkitComponentManager(plWorld* pWorld)
